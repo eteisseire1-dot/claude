@@ -27,7 +27,6 @@ if __name__=="__main__":
       html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #05060d; }}
       #root {{ position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Baloo 2", sans-serif; }}
       #gl, .full {{ position: absolute; inset: 0; width: 1080px; height: 1920px; }}
-      #vig {{ background: radial-gradient(ellipse 95% 85% at 50% 48%, rgba(8,4,14,0) 35%, rgba(8,4,14,.05) 55%, rgba(8,4,14,.16) 75%, rgba(8,4,14,.34) 100%); }}
       #flash {{ background: #ffe2b0; opacity: 0; }} #black {{ background: #05060d; opacity: 0; }}
       .cap {{ position: absolute; left: 90px; width: 900px; top: 1265px; height: 200px; display: flex; align-items: center; justify-content: center; text-align: center; visibility: hidden; opacity: 0; }}
       .cap span {{ font-weight: 700; font-size: 74px; line-height: 1.04; color: #fffdf6; -webkit-text-stroke: 12px rgba(24,14,20,.9); paint-order: stroke fill; text-shadow: 0 6px 18px rgba(0,0,0,.45); }}
@@ -38,7 +37,6 @@ if __name__=="__main__":
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="60" data-width="1080" data-height="1920">
       <canvas id="gl" width="1080" height="1920"></canvas>
-      <div class="full" id="vig"></div>
       <div class="full" id="flash"></div>
       <div class="full" id="black"></div>
       <div id="caps" class="clip" data-track-kind="captions" data-start="0" data-duration="60" data-track-index="2">
