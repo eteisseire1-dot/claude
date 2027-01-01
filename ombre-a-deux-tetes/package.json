@@ -1,0 +1,14 @@
+{
+  "name": "ombre-a-deux-tetes",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --outfile=dist/scene.bundle.js && cp node_modules/gsap/dist/gsap.min.js assets/ && python3 build.py && python3 mix.py && mkdir -p dist/assets && mv index.html dist/ && mv assets/mix.wav assets/gsap.min.js dist/assets/ && cp assets/*.woff2 dist/assets/",
+    "render": "hyperframes render dist -o ombre-a-deux-tetes.mp4 --fps 30 --quality looks"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "gsap": "3.15.1",
+    "hyperframes": "0.10.85",
+    "three": "0.188.0"
+  }
+}
